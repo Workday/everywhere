@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Sana from Workday": {
+      "type": "http",
+      "url": "https://sana.we.myworkday.com/<tenant>/mcp"
+    }
+  }
+}

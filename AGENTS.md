@@ -55,6 +55,7 @@ The plugin manifest is a public contract for everyone who has already installed 
 | ---------------------- | ------------------------------------------------- |
 | `.claude-plugin/`      | Marketplace manifest listing the published plugin |
 | `plugins/sana/`        | The Sana plugin for 3rd party agent frameworks    |
+| `plugins/sana-gemini/` | The Sana plugin for Gemini                        |
 | `tests/claude-plugin/` | Plugin bundle and connector policy tests          |
 
 ## Toolchain

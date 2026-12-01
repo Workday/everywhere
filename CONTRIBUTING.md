@@ -47,6 +47,10 @@ empty `url` (an Owner enters the tenant's URL through the connector listing), de
 ensure the marketplace lists only Sana from Workday and migrates existing `everywhere` installs to
 `sana`.
 
+The Gemini plugin lives in `plugins/sana-gemini` with its own manifest, `.mcp.json` and version. Its
+skills are copies of the ones in `plugins/sana`, minus the onboard card, and a test keeps them
+identical. When you change a shared skill, copy the change to both places.
+
 ### Testing a plugin change locally
 
 Point a local marketplace at your checkout, then install from it:

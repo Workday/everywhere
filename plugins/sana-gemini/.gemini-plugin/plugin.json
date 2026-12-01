@@ -1,0 +1,26 @@
+{
+  "name": "sana",
+  "displayName": "Sana from Workday",
+  "version": "1.0.0",
+  "description": "Use Sana to get answers and act in Workday without switching tools. Check time-off balances and submit requests, review pay, find policies, file expenses, or approve transactions. HR and finance self-service are live, with more as admins enable agents. Sana respects each person’s Workday permissions and approval chains. Requires a Workday UMSA.",
+  "icon": "./logo.png",
+  "author": {
+    "name": "Workday",
+    "url": "https://www.workday.com"
+  },
+  "homepage": "https://github.com/Workday/everywhere",
+  "repository": "https://github.com/Workday/everywhere",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://www.workday.com/en-us/privacy.html",
+  "supportUrl": "https://www.workday.com/en-ca/services/support.html",
+  "documentationUrl": "https://github.com/Workday/everywhere/blob/main/docs/gemini.md",
+  "termsOfServiceUrl": "https://www.workday.com/en-us/legal/end-user-agreement.html",
+  "keywords": ["workday", "mcp", "sana"],
+  "skills": [
+    "./skills/using-workday-design/SKILL.md",
+    "./skills/workday/SKILL.md",
+    "./skills/workday-agent-dialogue/SKILL.md",
+    "./skills/workday-tools-only/SKILL.md"
+  ],
+  "mcpServers": "./.mcp.json"
+}
