@@ -10,18 +10,22 @@ session cannot read gateway resources, and `workday-agent-dialogue` after routin
 
 ## Install
 
+In Claude on the web, Desktop, or Cowork, an organization Owner adds [**Sana from
+Workday**][listing] from the plugin directory. In Claude Code:
+
 ```text
 /plugin marketplace add Workday/everywhere
 /plugin install sana@workday
 ```
 
-The connector needs your Workday tenant's MCP URL and an OAuth client (ID and secret), entered by an
-organization Owner (or, in Claude Code, by each user) — the gateway does not support automatic
-client registration. The plugin's README walks through the setup, including the redirect URIs to
-register on the client. Members then sign in with their own Workday account.
+The connector needs your Workday tenant's MCP URL and an OAuth client (ID and secret), entered once
+by an organization Owner — the gateway does not support automatic client registration. Members then
+sign in with their own Workday account.
 
-Full configuration, connection, and troubleshooting docs live in the plugin's README:
-[`plugins/sana/`](plugins/sana/README.md).
+Setup, connection, and troubleshooting steps live in the host guides:
+[`docs/claude-setup.md`](docs/claude-setup.md) for Claude and
+[`docs/chatgpt-setup.md`](docs/chatgpt-setup.md) for ChatGPT. The plugin's README,
+[`plugins/sana/`](plugins/sana/README.md), is the listing copy and holds no setup steps.
 
 ### Migrating from `everywhere`
 
@@ -67,7 +71,7 @@ manifest. Claude reads it at that path. ChatGPT accepts a Claude-compatible mani
 the same file and takes its directory listing from the `interface` block, which Claude ignores. The
 `.claude-plugin/` folder at the repo root is a different thing: it is Claude's marketplace catalog,
 which says where the plugin is. ChatGPT installs from a zip built by `just bundle-chatgpt`; see
-`docs/chatgpt.md`.
+`docs/chatgpt-setup.md`.
 
 ## Development
 
@@ -82,3 +86,6 @@ just test    # validate the manifests
 ## License
 
 [Apache-2.0](LICENSE)
+
+[listing]:
+  https://claude.ai/plugins/id/4b80ba1c-a069-4887-90a1-c110b2297063%40anthropic-plugin-directory

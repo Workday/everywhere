@@ -268,8 +268,9 @@ builds, clear legal posture).
 ### README and documentation
 
 - The **README** should stay **interesting, accurate, and sufficient for onboarding**: what the
-  project is, how to install the plugin quickly, and where to read more (`plugins/sana/README.md`
-  for configuration, `CONTRIBUTING.md` for dev setup).
+  project is, how to install the plugin quickly, and where to read more (`docs/claude-setup.md` and
+  `docs/chatgpt-setup.md` for host setup, `CONTRIBUTING.md` for dev setup). `plugins/sana/README.md`
+  is listing copy and carries no setup steps.
 - The README must keep pointing at the `sdk` branch. Visitors arriving for `@workday/everywhere`
   land on `main` first, and a missing pointer reads as a deleted project.
 - When workflow commands change, **update the docs you touch** so a newcomer is not misled.
