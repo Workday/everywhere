@@ -59,7 +59,8 @@ The published package on npm is unchanged; releases from that branch are current
 | `.claude-plugin/`              | Claude's marketplace catalog: which plugins this repo offers |
 | `plugins/sana/`                | The Sana plugin for Claude and ChatGPT                       |
 | `plugins/sana/.claude-plugin/` | The plugin's one manifest, read by both hosts                |
-| `docs/`                        | Host setup guides, kept outside the plugin                   |
+| `plugins/sana-gemini/`         | The Sana plugin for Gemini, with its own manifest and skills |
+| `docs/`                        | Host setup guides, kept outside the plugins                  |
 | `tests/claude-plugin/`         | Manifest validation tests                                    |
 
 **One manifest for two hosts.** `plugins/sana/.claude-plugin/plugin.json` is the plugin's only

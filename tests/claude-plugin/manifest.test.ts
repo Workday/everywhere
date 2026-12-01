@@ -447,7 +447,7 @@ describe('the plugin folder', () => {
 });
 
 describe('the plugins folder', () => {
-  it('holds one plugin, which Claude and ChatGPT both load', () => {
-    expect(readdirSync(resolve(repoRoot, 'plugins')).sort()).toEqual(['sana']);
+  it('holds the Sana plugin, which Claude and ChatGPT both load, and the Gemini plugin', () => {
+    expect(readdirSync(resolve(repoRoot, 'plugins')).sort()).toEqual(['sana', 'sana-gemini']);
   });
 });
