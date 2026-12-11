@@ -361,27 +361,48 @@ describe('the plugin manifest', () => {
       expect(listing[listingField]).toBe(manifest[manifestField]);
     });
 
-    // Admins apply for the Beta through a separate access form for each host. The manifest
-    // description is what Claude shows, and the listing's longDescription is what ChatGPT shows, so
-    // the two descriptions match except for which form they link. This is temporary: when the Beta
-    // ends, drop the links, delete this block and restore the plain longDescription-equals-description
-    // check above.
-    describe('the access form link', () => {
-      const claudeAccessForm = 'https://forms.gle/pz138pmAUE8x92B46';
+    // The manifest description is what Claude shows, and the listing's longDescription is what
+    // ChatGPT shows. Claude's description is the whole Overview of its directory listing. It opens
+    // with the listing tagline, which names Claude, so ChatGPT keeps its own text. Claude rejects a
+    // description over 500 characters and shows no link text, so the license URL is written out.
+    // Claude is out of the Beta, so its description carries no access form. ChatGPT is still in the
+    // Beta, so its longDescription ends with the sentence that links its access form. When the
+    // ChatGPT Beta ends, drop that sentence and its test.
+    describe('the description', () => {
+      describe('in Claude', () => {
+        it('is the directory listing copy', () => {
+          expect(manifest.description).toBe(
+            'Use Sana in Claude to get answers and take action in Workday without switching tools. Sana uses only the Workday information each person is allowed to see. The same permissions, approval chains, and business rules apply to every answer and action.\n\nUse is subject to your Workday Universal Main Subscription Agreement (UMSA) and the End-User License Agreement (https://www.workday.com/en-us/legal/end-user-agreement.html). Capabilities depend on your organization’s entitlements and configuration.'
+          );
+        });
+
+        it('fits the 500 characters Claude accepts', () => {
+          expect(String(manifest.description).length).toBeLessThanOrEqual(500);
+        });
+
+        it('links the same license as the terms of service', () => {
+          expect(String(manifest.description)).toContain(String(manifest.termsOfServiceUrl));
+        });
+      });
+    });
+
+    describe('the Beta access form', () => {
       const chatgptAccessForm = 'https://forms.gle/VwG9avJces6m71cq5';
 
-      it('points ChatGPT at the ChatGPT access form', () => {
-        expect(listing.longDescription).toContain(chatgptAccessForm);
+      describe('in Claude', () => {
+        it('is not mentioned', () => {
+          expect(String(manifest.description)).not.toMatch(/beta|forms\.gle/i);
+        });
       });
 
-      it('points Claude at the Claude access form', () => {
-        expect(manifest.description).toContain(claudeAccessForm);
-      });
-
-      it('is the only difference between the two descriptions', () => {
-        expect(listing.longDescription).toBe(
-          String(manifest.description).replace(claudeAccessForm, chatgptAccessForm)
-        );
+      describe('in ChatGPT', () => {
+        it('ends the description', () => {
+          expect(String(listing.longDescription)).toMatch(
+            new RegExp(
+              ` Beta: admins can apply for access here: ${chatgptAccessForm.replace(/\./g, '\\.')}$`
+            )
+          );
+        });
       });
     });
 

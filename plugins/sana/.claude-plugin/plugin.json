@@ -1,8 +1,8 @@
 {
   "name": "sana",
   "displayName": "Sana from Workday",
-  "version": "1.0.3",
-  "description": "Use Sana to get answers and act in Workday without switching tools. Check time-off balances and submit requests, review pay, find policies, file expenses, or approve transactions. HR and finance self-service are live, with more as admins enable agents. Sana respects each person’s Workday permissions and approval chains. Requires a Workday UMSA. Beta: admins can apply for access here: https://forms.gle/pz138pmAUE8x92B46",
+  "version": "1.0.4",
+  "description": "Use Sana in Claude to get answers and take action in Workday without switching tools. Sana uses only the Workday information each person is allowed to see. The same permissions, approval chains, and business rules apply to every answer and action.\n\nUse is subject to your Workday Universal Main Subscription Agreement (UMSA) and the End-User License Agreement (https://www.workday.com/en-us/legal/end-user-agreement.html). Capabilities depend on your organization’s entitlements and configuration.",
   "icon": "./logo.png",
   "author": {
     "name": "Workday"
@@ -12,7 +12,7 @@
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://www.workday.com/en-us/privacy.html",
   "supportUrl": "https://www.workday.com/en-ca/services/support.html",
-  "documentationUrl": "https://collaborate.workday.com/t5/Workday-for-Teams-Slack-Copilot/Sana-for-Claude-EA-Program-Invitation/ta-p/2290778",
+  "documentationUrl": "https://collaborate.workday.com/t5/Workday-for-Teams-Slack-Copilot/Announcement-Sana-for-Claude-is-now-GA/ta-p/2333395",
   "termsOfServiceUrl": "https://www.workday.com/en-us/legal/end-user-agreement.html",
   "keywords": ["workday", "mcp", "sana"],
   "skills": ["./skills/"],

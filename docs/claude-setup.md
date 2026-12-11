@@ -16,8 +16,6 @@ Sana in Claude has two parts. Claude's plugin directory installs both together.
 ## Before you start
 
 - An active Workday UMSA, with the Sana for Claude agent available in Agent Management Hub.
-- Access to the Beta. Workday approves each organization, and [the plugin's page in Claude][listing]
-  has the request form.
 - A Workday admin who can configure the agent and generate its client credentials.
 - A Claude organization Owner who can add plugins and connectors.
 - The Workday MCP URL for your tenant and the Redirect URI, from your Workday setup materials.
@@ -41,12 +39,9 @@ the plugin and the connection in Claude.
 ### 2. Claude Owner: add Sana from Workday
 
 1. Open [Sana from Workday][listing] in Claude's plugin directory.
-2. During the Beta, the page shows **Request access** until your organization is approved. Select it
-   and complete the form. Workday emails you when you are approved, and the button changes to **Add
-   to Claude**.
-3. Select **Add to Claude**, then **Add for your team**.
-4. Enter the Workday MCP URL as the server URL, and the OAuth client ID and secret.
-5. Select **Connect** and sign in to Workday to confirm it works.
+2. Select **Add to Claude**, then **Add for your team**.
+3. Enter the Workday MCP URL as the server URL, and the OAuth client ID and secret.
+4. Select **Connect** and sign in to Workday to confirm it works.
 
 ### Claude Code
 
